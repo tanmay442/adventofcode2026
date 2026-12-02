@@ -11,6 +11,6 @@ resolution-markers = [
 ]
 
 [[package]]
-name = "adventofcode"
+name = "adventofcode2026"
 version = "0.1.0"
 source = { editable = "." }

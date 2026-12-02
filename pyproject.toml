@@ -1,7 +1,7 @@
 [project]
-name = "adventofcode"
+name = "adventofcode2026"
 version = "0.1.0"
-description = "Advent Of Code"
+description = "Advent Of Code - 2026"
 readme = "README.md"
 authors = [
     { name = "Tanmay Goel", email = "goeltanmay442@gmail.com" }
@@ -11,7 +11,7 @@ dependencies = [
 ]
 
 [project.scripts]
-adventofcode = "adventofcode:main"
+adventofcode2026 = "adventofcode2026:main"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]
