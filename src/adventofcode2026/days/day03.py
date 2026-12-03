@@ -1,6 +1,14 @@
-map: list[
-    str
-] = """#.....................#.........#.......................#............................................................#.......................
+import functools
+from collections.abc import Sequence
+
+grid: Sequence[str]
+
+
+def neededvars(func):
+
+    grid: Sequence[
+        str
+    ] = """#.....................#.........#.......................#............................................................#.......................
 .......................................#......##....................#........................................................................
 .#...........................................................................#...........................#..............................#....
 ..............................................##......#..................................................#.......................#...........
@@ -142,10 +150,19 @@ map: list[
 ...........................................................................................#.............#.............#.....................
 ..#.............#...#..........#............................#......#..##..#....................#..................#....................#.....""".splitlines()
 
+    func.__globals__["grid"] = grid
 
-def csquare(grid: list[str]) -> int:
+    @functools.wraps(func)
+    def wrapper(*args, **kwargs):
+        return func(*args, **kwargs)
+
+    return wrapper
+
+
+@neededvars
+def csquare() -> int:
     rows = len(grid)
-    cols = len(grid[0]) if rows > 0 else 0
+    cols = len(grid[0])
     sc = 0
 
     for r in range(rows):
@@ -166,6 +183,37 @@ def csquare(grid: list[str]) -> int:
     return sc
 
 
-print("Total Afforested Suqarestree:", csquare(map))
+@neededvars
+def csquare_part2() -> int:
+    rows = len(grid)
+    cols = len(grid[0])
+    sc = 0
+
+    trees: list[tuple[int, int]] = list()
+
+    for r in range(rows):
+        for c in range(cols):
+            if grid[r][c] == "#":
+                trees.append((r, c))
+
+    for r1, c1 in trees:
+        for r2, c2 in trees:
+            if (r1, c1) == (r2, c2):
+                continue
+
+            dr = r2 - r1
+            dc = c2 - c1
+
+            r3, c3 = r2 - dc, c2 + dr
+            r4, c4 = r1 - dc, c1 + dr
+
+            if 0 <= r3 < rows and 0 <= c3 < cols and 0 <= r4 < rows and 0 <= c4 < cols:
+                if grid[r3][c3] == "#" and grid[r4][c4] == "#":
+                    sc += 1
+
+    return sc // 4
 
 
+if __name__ == "__main__":
+    print("Total Afforested Suqarestree:", csquare())
+    print("Diagonal Included count :", csquare_part2())
