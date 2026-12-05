@@ -1,6 +1,7 @@
 from .days.day01 import three_most_and_least_common
 from .days.day02 import day02p1, day02p2
 from .days.day03 import csquare, csquare_part2
+from .days.day04 import min_instructions_fast, min_instructions
 
 
 def main() -> None:
@@ -21,6 +22,11 @@ def main() -> None:
     print("Day 3 Results:")
     print(f"Total Afforested Suqarestree: {csquare()}")
     print(f"Diagonal Included count: {csquare_part2()}\n")
+
+    # Day 4
+    print("Day 4 Results:")
+    print(f"Minimum Instructions (Standard) p1 : {min_instructions()}")
+    print(f"Minimum Instructions (Fast) p2 : {min_instructions_fast()}\n")
 
 
 if __name__ == "__main__":
