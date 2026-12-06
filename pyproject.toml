@@ -8,6 +8,9 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "matplotlib>=3.11.2",
+    "networkx>=3.7",
+    "scipy>=1.18.1",
 ]
 
 [project.scripts]

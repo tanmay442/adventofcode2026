@@ -3,6 +3,7 @@ from .days.day02 import day02p1, day02p2
 from .days.day03 import csquare, csquare_part2
 from .days.day04 import min_instructions_fast, min_instructions
 from .days.day05 import snumber, sanumber
+from .days.day06 import light_2026, middle_light
 
 
 def main() -> None:
@@ -33,6 +34,11 @@ def main() -> None:
     print("Day 5 Results:")
     print(f"Part 1 : {snumber()}")
     print(f"Part 2 : {sanumber()}\n")
+
+    # Day 6
+    print("Day 6 Results:")
+    print(f"Middle Light ID: {middle_light()}")
+    print(f"Light 2026 Coordinates: {light_2026()}\n")
 
 
 if __name__ == "__main__":
