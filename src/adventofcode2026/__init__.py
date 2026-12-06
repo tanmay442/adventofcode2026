@@ -2,6 +2,7 @@ from .days.day01 import three_most_and_least_common
 from .days.day02 import day02p1, day02p2
 from .days.day03 import csquare, csquare_part2
 from .days.day04 import min_instructions_fast, min_instructions
+from .days.day05 import snumber, sanumber
 
 
 def main() -> None:
@@ -27,6 +28,11 @@ def main() -> None:
     print("Day 4 Results:")
     print(f"Minimum Instructions (Standard) p1 : {min_instructions()}")
     print(f"Minimum Instructions (Fast) p2 : {min_instructions_fast()}\n")
+
+    # Day 5
+    print("Day 5 Results:")
+    print(f"Part 1 : {snumber()}")
+    print(f"Part 2 : {sanumber()}\n")
 
 
 if __name__ == "__main__":

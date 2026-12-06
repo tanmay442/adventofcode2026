@@ -2,6 +2,7 @@ import functools
 
 barcodes: list[str] = []
 
+
 def neededvars(func):
 
     barcode: str = """????
@@ -3994,6 +3995,7 @@ g?g?????"""
 
     return wrapper
 
+
 @neededvars
 def min_instructions(barcodes_list: list = None) -> int:
     if barcodes_list is None:
@@ -4015,6 +4017,7 @@ def min_instructions(barcodes_list: list = None) -> int:
         else:
             total += n
     return total
+
 
 @neededvars
 def min_instructions_fast(barcodes_list: list = None) -> int:
@@ -4039,6 +4042,7 @@ def min_instructions_fast(barcodes_list: list = None) -> int:
         if valid:
             return p
     return n
+
 
 if __name__ == "__main__":
     print("Part 2: ", min_instructions_fast())
