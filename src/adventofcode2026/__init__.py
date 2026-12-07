@@ -4,6 +4,7 @@ from .days.day03 import csquare, csquare_part2
 from .days.day04 import min_instructions_fast, min_instructions
 from .days.day05 import snumber, sanumber
 from .days.day06 import light_2026, middle_light
+from .days.day07 import location
 
 
 def main() -> None:
@@ -39,6 +40,11 @@ def main() -> None:
     print("Day 6 Results:")
     print(f"Middle Light ID: {middle_light()}")
     print(f"Light 2026 Coordinates: {light_2026()}\n")
+
+    # Day 7
+    print("Day 7 Results:")
+    print(f"Shovel Coordinates: {location('SHOVEL')}")
+    print(f"X Coordinates: {location('X')}\n")
 
 
 if __name__ == "__main__":
