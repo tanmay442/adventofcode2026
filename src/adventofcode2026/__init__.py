@@ -5,6 +5,7 @@ from .days.day04 import min_instructions_fast, min_instructions
 from .days.day05 import snumber, sanumber
 from .days.day06 import light_2026, middle_light
 from .days.day07 import location
+from .days.day08 import word_pass, word_pass_extended
 
 
 def main() -> None:
@@ -45,6 +46,11 @@ def main() -> None:
     print("Day 7 Results:")
     print(f"Shovel Coordinates: {location('SHOVEL')}")
     print(f"X Coordinates: {location('X')}\n")
+
+    # Day 8
+    print("Day 8 Results:")
+    print(f"Password: {word_pass()}")
+    print(f"Password (extended start): {word_pass_extended()}\n")
 
 
 if __name__ == "__main__":
