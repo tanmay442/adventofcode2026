@@ -8,6 +8,7 @@ from .days.day07 import location
 from .days.day08 import word_pass, word_pass_extended
 from .days.day09 import circuit_time, repair_time
 from .days.day10 import broadcast_instructions, shelter_instructions
+from .days.day11 import final_value, location_count
 
 
 def main() -> None:
@@ -63,6 +64,11 @@ def main() -> None:
     print("Day 10 Results:")
     print(f"Product of minimum instructions: {shelter_instructions()}")
     print(f"Broadcast product: {broadcast_instructions()}\n")
+
+    # Day 11
+    print("Day 11 Results:")
+    print(f"Final value: {final_value()}")
+    print(f"Location count: {location_count()}\n")
 
 
 if __name__ == "__main__":
